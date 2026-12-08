@@ -1,5 +1,8 @@
 # Greenhouse After Dark
 
+https://github.com/JonathanArthur-Jose/Assignment-4.1-Greenhouse-After-Dark/tree/main
+
+
 Run `python main.py` from this directory using Python 3.8 or later. The game uses the standard library.
 
 Keep the oxygen garden running through ten night-shift decisions. You start with 50 Garden Points and zero Noise Marks. At dawn you need at least 50 points and at most five marks. Enter the words shown in the exploration menu. Choose A, B, or C during a story encounter.
